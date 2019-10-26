@@ -4,7 +4,12 @@ Welcome to the CountDown-Movie-APP-IOS wiki!
 I am nowhere advance in IOS but I do enjoy very much to build apps and enjoy learning for countless hours. I have shared a video on how to replicate the app on youtube, A link will be coming soon. Meanwhile here is a link to my site for feedback and other projects, if you have any great ideas reach me, I'm a senior student in South Florida.
 
 # WebSite
-http://www.cogitocode.org/
+cogitoCODE.org
+<http://www.cogitocode.org/>
+
+# YouTube
+CODE By cogitoCODE
+< https://www.youtube.com/channel/UCacES69UQmxNMGC-f0M4-9g >
 
 # Here are some Images of the Final Product
 
